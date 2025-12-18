@@ -1,0 +1,112 @@
+/* Import fonts for classic look */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Roboto:wght@400;500;700&display=swap');
+
+.news-header {
+  background-color: var(--bg); 
+  color: var(--text);
+  font-family: 'Roboto', sans-serif;
+  border-bottom: 1px solid var(--border);
+}
+
+/* --- LEVEL 1: TOP BAR --- */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px;
+  background-color: var(--bg-elevated); 
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.top-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-welcome { font-weight: 500; color: var(--text); }
+.divider { color: var(--border); }
+.top-link { color: var(--text); text-decoration: none; transition: color 0.2s; }
+.top-link:hover { color: var(--accent); }
+
+.text-btn {
+  background: none; border: none; padding: 0; 
+  font-family: inherit; font-size: inherit; cursor: pointer; 
+  color: var(--text);
+}
+.logout-btn:hover { color: var(--accent); text-decoration: underline; }
+
+/* --- LEVEL 2: BRANDING --- */
+.brand-container {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.brand-logo {
+  font-family: 'Playfair Display', serif; 
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin: 0;
+  color: var(--text);
+  letter-spacing: -1px;
+}
+
+.brand-highlight {
+  color: var(--accent); 
+}
+
+.brand-tagline {
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  color: var(--text-secondary);
+  margin-top: 5px;
+  text-transform: uppercase;
+}
+
+/* --- LEVEL 3: MAIN NAVIGATION --- */
+.main-nav {
+  border-top: 1px solid var(--text);
+  border-bottom: 3px double var(--text); 
+  padding: 10px 0;
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-link { /* Changed from .nav-item to .nav-link for consistency */
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+  padding: 5px 0;
+}
+
+/* NavLink active state for the current topic/page */
+.nav-link:hover, .nav-link.active {
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent);
+}
+
+/* --- LEVEL 4: TICKER --- */
+.breaking-news {
+  background-color: var(--text);
+  color: var(--bg);
+  padding: 8px 20px;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+}
+
+.breaking-label {
+  background-color: var(--accent);
+  padding: 2px 8px;
+  font-weight: bold;
+  margin-right: 15px;
+}

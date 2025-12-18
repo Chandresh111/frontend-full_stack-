@@ -1,0 +1,113 @@
+/* ===============================
+   Editorial Typography – NewsCurate
+   =============================== */
+
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+/* Page background */
+.article-page {
+  background-color: #f6f7f8;
+  padding: 48px 0;
+}
+
+/* Main article card */
+.article-container {
+  max-width: 720px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 48px 56px;
+  border-radius: 6px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+/* Topic / Category */
+.article-topic {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #1d4ed8;
+  margin-bottom: 14px;
+}
+
+/* Article Title */
+.article-title {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 18px;
+}
+
+/* Summary / Deck */
+.article-summary {
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin-bottom: 36px;
+}
+
+/* Image wrapper */
+.article-image-wrapper {
+  margin: 32px 0;
+}
+
+.article-image-wrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+}
+
+/* Article body */
+.article-content {
+  font-family: "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #1f2937;
+}
+
+/* Paragraph rhythm */
+.article-content p {
+  margin-bottom: 22px;
+}
+
+/* Tags */
+.article-tags {
+  margin-top: 36px;
+}
+
+.article-tags span {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  color: #374151;
+  margin-right: 10px;
+}
+
+/* Source */
+.article-source {
+  margin-top: 44px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Back link */
+.back-link {
+  display: inline-block;
+  margin-top: 24px;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}

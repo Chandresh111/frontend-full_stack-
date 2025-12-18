@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap');
+
+.homepage-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* HERO SECTION */
+.hero-wrapper {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  margin-bottom: 50px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.hero-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  object-position: center right;
+}
+
+
+.hero-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.category-tag {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: #d32f2f;
+  color: white;
+  padding: 5px 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin: 15px 0;
+  line-height: 1.2;
+}
+
+.hero-excerpt {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* SIDEBAR */
+.sidebar-header {
+  font-family: 'Playfair Display', serif;
+  border-bottom: 2px solid #000;
+  margin-top: 0;
+  padding-bottom: 10px;
+}
+
+.sidebar-item {
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+  list-style: none;
+}
+
+.sidebar-category {
+  color: #d32f2f;
+  font-size: 0.7rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.sidebar-title {
+  display: block;
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: #222;
+  text-decoration: none;
+  margin-top: 5px;
+}
+
+.sidebar-title:hover {
+  text-decoration: underline;
+}
+
+/* GRID SECTION */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  border-left: 5px solid #d32f2f;
+  padding-left: 15px;
+}
+
+.feed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.grid-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.grid-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  margin: 10px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-wrapper {
+    grid-template-columns: 1fr; 
+  }
+}

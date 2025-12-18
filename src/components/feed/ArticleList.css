@@ -1,0 +1,13 @@
+.article-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 👈 same width as 1st card */
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .article-list {
+    grid-template-columns: 1fr;
+  }
+}
